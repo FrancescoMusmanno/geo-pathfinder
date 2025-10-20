@@ -1,7 +1,10 @@
 # 🌍 Geo-Pathfinder
+
 **Geo-Pathfinder** is a Python-based research tool designed to compute the pairwise *road network distances* and *travel times* between geographic coordinates using the **OpenStreetMap Routing API (OSRM)**.  
 It provides a reproducible, data-driven foundation for spatial analysis, transport optimization, and geospatial modeling.
+
 ---
+
 ## 🧭 Overview
 Geo-Pathfinder processes a set of latitude/longitude coordinates supplied via a CSV file and computes all possible **A→B** route combinations (excluding self-pairs).  
 For each pair, it queries the **OSRM public routing service** to extract:
@@ -20,7 +23,9 @@ This workflow enables high-resolution geospatial comparisons across multiple sit
 - Mobility and transport network analysis
 - Route optimization and accessibility modeling
 - Urban planning and spatial data mining
+
 ---
+
 ## 🏗️ Project Structure
 ```
 geo_pathfinder/
@@ -38,7 +43,9 @@ geo_pathfinder/
 ├── requirements.txt
 └── README.md
 ```
+
 ---
+
 ## 📄 Input Format
 
 The input CSV must be located at `data/coordinates.csv` and contain the following columns:
@@ -86,7 +93,9 @@ Sample console output:
  - data/distances.csv
  - data/durations.csv
 ```
+
 ---
+
 ## 📊 Output Format
 The output CSV files `distances.csv` and `durations.csv` will have the following structure:
 ```csv
